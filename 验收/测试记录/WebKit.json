@@ -1,0 +1,96 @@
+{
+  "version": "27.2",
+  "cases": [
+    {
+      "mode": "car",
+      "width": 1276,
+      "height": 801,
+      "mobile": false,
+      "http": false,
+      "pin": "",
+      "gl": true,
+      "loadMs": 6045,
+      "requests": 0,
+      "size": [
+        1276,
+        801
+      ]
+    },
+    {
+      "mode": "walk",
+      "width": 393,
+      "height": 852,
+      "mobile": true,
+      "http": true,
+      "pin": "E505 教室",
+      "gl": true,
+      "loadMs": 5429,
+      "requests": 43,
+      "size": [
+        628,
+        1363
+      ]
+    },
+    {
+      "mode": "flight",
+      "width": 852,
+      "height": 393,
+      "mobile": true,
+      "http": true,
+      "pin": "",
+      "gl": true,
+      "loadMs": 5554,
+      "requests": 43,
+      "size": [
+        1363,
+        628
+      ]
+    },
+    {
+      "mode": "walk",
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "http": false,
+      "pin": "B625 会议室",
+      "gl": true,
+      "loadMs": 5159,
+      "requests": 0,
+      "size": [
+        624,
+        1350
+      ]
+    },
+    {
+      "mode": "car",
+      "width": 844,
+      "height": 390,
+      "mobile": true,
+      "http": false,
+      "pin": "",
+      "gl": true,
+      "loadMs": 5149,
+      "requests": 0,
+      "size": [
+        1350,
+        624
+      ]
+    },
+    {
+      "mode": "flight",
+      "width": 1340,
+      "height": 810,
+      "mobile": false,
+      "http": false,
+      "pin": "谷河水杉径",
+      "gl": true,
+      "loadMs": 5237,
+      "requests": 0,
+      "size": [
+        1340,
+        810
+      ]
+    }
+  ],
+  "fail": []
+}

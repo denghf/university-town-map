@@ -1,0 +1,17 @@
+Source survey 85101 points 98872 segments
+Baked clearance from 9458011 triangles; 41864 runs
+mesh/airspace 0.7s PASS
+mesh/corridors 1.2s PASS
+mesh/riverSurface 1.5s PASS
+mesh/surfaces 0.1s PASS
+mesh/finishes 0.1s PASS
+Export summary {'objects': 9290, 'cameras': 545, 'images': 502, 'groups': 124, 'trees': 3320, 'vertices': 6627808, 'triangles': 9707996, 'removed': 45241}
+Verified both ramp mouths at 20 positions
+Verified packed project Counter({'triangles': 9707996, 'plants': 3320, 'objects': 2393}) 16 · 北门至图书馆
+Local geometry {'meshes': 2393, 'triangles': 9707996, 'collapsed': 0, 'inconsistent': 0, 'multiEdges': 7720, 'shortEdges': 0, 'minimumArea': 1.8597347661852837e-08} issues []
+Built single-file game 35740874
+HTML-IDENTICAL
+INPUTS-IDENTICAL
+Static guide 1533 links, B625/6F, car, 44 same-origin requests
+tested 3140 bad 0 spans 0
+COMPLETED

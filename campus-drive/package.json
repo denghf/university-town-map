@@ -1,0 +1,44 @@
+{
+  "name": "university-town-map",
+  "version": "1.0.0",
+  "description": "大学城地图 · 中山大学广州校区东校园与广东工业大学",
+  "scripts": {
+    "build": "node build.mjs --all",
+    "build:offline": "node build.mjs --offline",
+    "build:web": "node build.mjs --web",
+    "build:qa": "node build.mjs --qa",
+    "preview": "node serve.mjs",
+    "preview:web": "node serve-web.mjs",
+    "lint": "eslint src",
+    "format": "prettier --write \"src/**/*.js\" \"tests/*.mjs\" \"art/sysu/*.mjs\" \"art/sysu/guide/*.{mjs,js,css}\" build*.mjs serve*.mjs eslint.config.mjs",
+    "format:check": "prettier --check \"src/**/*.js\" \"tests/*.mjs\" \"art/sysu/*.mjs\" \"art/sysu/guide/*.{mjs,js,css}\" build*.mjs serve*.mjs eslint.config.mjs",
+    "test": "npm run lint && npm run build:qa && node tests/storeys.mjs && node tests/search.mjs --unit && node tests/places.mjs && node tests/journeys.mjs && node tests/flight.mjs",
+    "guide": "node art/sysu/handbook.mjs",
+    "test:guide": "node tests/handbook.mjs && node tests/staticGuide.mjs",
+    "views": "node tests/views.mjs",
+    "export:scene": "node build.mjs --qa && node art/sysu/export.mjs",
+    "test:all": "npm run lint && npm run export:scene && npm run build:qa && npm run build && node tests/verify.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "esbuild": "0.25.11",
+    "kontra": "10.0.2",
+    "playwright-core": "1.66.0",
+    "three": "0.180.0"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "basisu": "1.16.3",
+    "eslint": "10.17.0",
+    "globals": "16.5.0",
+    "prettier": "3.10.2",
+    "sharp": "0.34.5"
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true,
+    "printWidth": 110,
+    "trailingComma": "es5"
+  }
+}

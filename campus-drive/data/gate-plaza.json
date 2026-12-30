@@ -1,0 +1,7 @@
+{
+  "id": "gdut/south/plaza", "version": 1,
+  "fixtures": [
+    ["uplight", 91.58, 0.43, -4.95],
+    ["uplight", 96.42, 0.43, -4.95]
+  ]
+}

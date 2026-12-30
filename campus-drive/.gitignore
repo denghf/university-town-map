@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.blend1
+__pycache__/
+refs/
+qa/*.jpg
+qa/*.png
+qa/*.html
+qa/*.log
+qa/*.mp4
+qa/export-campus/
+*.tmp

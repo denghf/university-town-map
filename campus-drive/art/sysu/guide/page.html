@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2050%2050%22%3E%3Crect%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%2210%22%20fill%3D%22%23183f37%22%2F%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23fff7dc%22%20stroke-width%3D%222.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%20d%3D%22M5%2040H45M8%2040V17H18V12H32V17H42V40M5%2017H18M32%2017H45M15%2012H35M12%2040V25H18V40M32%2040V25H38V40M18%2017V25M32%2017V25M8%2022H18M32%2022H42M22%2017H28%22%2F%3E%3C%2Fsvg%3E">
+<title>中大东校园漫游手册 · 大学城地图</title>
+<style>/*SKIN*/</style>
+</head>
+<body>
+<svg class="icons" aria-hidden="true"><defs>
+<symbol id="gate" viewBox="0 0 50 36"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 32H47M7 32V9H18V4H32V9H43V32M4 9H18M32 9H46M15 4H35M11 32V18H18V32M32 32V18H39V32M21 32V14H29V32M18 9V18M32 9V18M7 14H18M32 14H43M22 9H28M7 6V4M43 6V4M18 4V1M32 4V1"/></g></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5H19V18" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12H20M13 5L20 12L13 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+<symbol id="glass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21" stroke-linecap="round"/></g></symbol>
+</defs></svg>
+<header id="top">
+<picture><source media="(max-width:680px)" srcset="<!--PORTRAIT-->"><img id="cover" src="<!--WIDE-->" alt=""></picture>
+<nav class="wrap" aria-label="主要栏目">
+<a class="brand" href="#top"><svg><use href="#gate"/></svg>大学城地图</a>
+<div class="pages"><a href="#guide">分区导览</a><a href="#directory">地点索引</a><a href="#checks">测试记录</a></div>
+<a class="open" href="大学城地图.html">打开游戏 <svg><use href="#out"/></svg></a>
+</nav>
+<div class="wrap intro">
+<p class="eyebrow"><span></span> 广州 · 小谷围岛　 /　 漫游手册</p>
+<h1>中大东校园</h1>
+<p class="line">从北门出发，沿逸仙大道往南走。<br>过了图书馆，就是球场与生活区。</p>
+<div class="keys"><span><kbd>1</kbd>开车</span><span><kbd>2</kbd>走路</span><span><kbd>3</kbd>直升机</span><span><kbd>M</kbd>地图</span></div>
+</div>
+</header>
+<main>
+<section id="guide" class="wrap">
+<div class="heading"><h2>分区导览</h2><p>选地图编号或区域名称，查看实机画面。</p></div>
+<div class="spread">
+ <div class="map">
+ <!--PLATE-->
+ <div id="markers"></div>
+ <div id="spot" hidden></div>
+ <small>游戏示意图　·　© OpenStreetMap 贡献者</small>
+ </div>
+ <article id="story">
+  <div id="chapters" aria-label="分区选择"></div>
+  <div class="topline"><h3 id="title"></h3><div class="pager"><span id="number"></span><button aria-label="上一张" id="back"><svg><use href="#arrow"/></svg></button><button aria-label="下一张" id="next"><svg><use href="#arrow"/></svg></button></div></div>
+  <button class="photo" id="photo" aria-label="放大当前实机画面"><img id="shot" alt=""><span aria-hidden="true"><svg><use href="#out"/></svg></span></button>
+  <div class="thumbs" id="thumbs" aria-label="选择照片"></div>
+  <div class="dest"><strong id="name" aria-live="polite"></strong><a class="action" id="pin" href="大学城地图.html">在游戏中查看 <svg><use href="#out"/></svg></a></div>
+  <p class="caption" id="desc"></p>
+ </article>
+</div>
+</section>
+<section id="directory">
+ <div class="wrap">
+  <div class="heading"><div><h2>地点索引</h2>
+   <p>中大共 <!--TOTAL--> 个地点，覆盖 <!--BUILDINGS--> 栋有名称的建筑。点选地点，在游戏里选择出发方式，即可指路或直接前往。</p></div>
+   <label class="input"><svg><use href="#glass"/></svg><input type="search" id="query" autocomplete="off" placeholder="搜楼名、教室、食堂…" aria-label="在中大范围内搜索"></label>
+  </div>
+  <div id="filters" aria-label="按园区查看"></div>
+  <div id="index"></div><p id="hint" role="status"></p>
+ </div>
+</section>
+<section id="checks" class="wrap">
+ <div class="heading"><h2>测试记录</h2><p>按游戏场景统计，实机测试使用本机 Chrome。</p></div>
+ <div id="stats"></div>
+ <div class="notes">
+ <div><h4>怎样看地图</h4><p>按 M，或点左上角的地名或小地图。教室号可直接输入 A206 或 E505。直接前往时，步行可到楼内，开车会停在附近道路，直升机会飞到建筑上空。切换光线按 T，天气按 Y，隐藏界面按 J。</p></div>
+ <div><h4>还原范围</h4><p>室内、部分通路和停机坪为游戏推演。宿舍开放公共区域，私人房间、工地及实际运行的机房不开放。手机测试为触控模拟，帧率和显存表现依设备而异。</p></div>
+ </div>
+ </section>
+</main>
+<footer><div class="wrap"><div><span>大学城地图　/　中山大学广州校区东校园</span><small>非官方游戏地图，不用于现实通行。地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 贡献者</a>，ODbL 1.0。</small></div><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="zoom" aria-label="实机大图"><button id="close" aria-label="关闭大图">×</button><img alt=""><div><button id="previous" aria-label="前一张"><svg><use href="#arrow"/></svg></button><span></span><button id="following" aria-label="后一张"><svg><use href="#arrow"/></svg></button></div></dialog>
+<script>const catalog=/*CONTENT*/</script>
+<script>/*INTERFACE*/</script>
+</body>
+</html>

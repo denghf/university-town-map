@@ -1,0 +1,5 @@
+# Tested with the Python 3.9 binary supplied with the macOS tools.
+# These are for regenerating the map. They are not runtime dependencies.
+numpy==2.0.2
+scipy==1.13.1
+shapely==2.0.7

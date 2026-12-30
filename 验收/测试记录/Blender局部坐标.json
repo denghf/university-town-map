@@ -1,0 +1,12 @@
+{
+  "totals": {
+    "meshes": 2393,
+    "triangles": 9707996,
+    "collapsed": 0,
+    "inconsistent": 0,
+    "multiEdges": 7720,
+    "shortEdges": 0,
+    "minimumArea": 1.8597347661852837e-08
+  },
+  "issues": []
+}

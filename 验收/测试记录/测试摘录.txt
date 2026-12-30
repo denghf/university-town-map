@@ -1,0 +1,869 @@
+[ mesh / airspace ]
+Checked 16065944 vertices above 0.9m. Insufficient clearance in 0 batches
+
+[ mesh / corridors ]
+{
+  faces: 9458011,
+  steps: 1507581,
+  unsupported: 0,
+  segments: 11962,
+  candidates: 1495008,
+  metres: 77598,
+  blocked: 0
+}
+
+[ mesh / riverSurface ]
+{
+  wet: 226395,
+  under: 23648,
+  islet: 68,
+  leaks: 0,
+  missing: 0,
+  traces: []
+}
+
+[ mesh / surfaces ]
+turf 4 polygons 929114.4 m² error 0.0000
+plots 13 polygons 861.3 m² error 0.0000
+asphalt 3 polygons 106585.5 m² error 0.0000
+kerbs 86 polygons 4776.9 m² error 0.0000
+pavement 195 polygons 263424.3 m² error 0.0000
+water 1 polygons 65295.6 m² error 0.0000
+waterView 1 polygons 1884172.6 m² error 0.0000
+lawns 10 polygons 21383.7 m² error 0.0000
+bridges 22 polygons 11409.6 m² error 0.0000
+courts 45 polygons 29792.2 m² error 0.0000
+buildings 107 polygons 174732.0 m² error 0.0000
+works 1 polygons 26377.5 m² error 0.0000
+488 triangulations verified
+
+[ mesh / finishes ]
+{
+  materials: 11,
+  meshes: 38,
+  palm: 2400,
+  reversed: 0,
+  sides: 26676,
+  badEdges: 0
+}
+
+[ world / storeys ]
+{
+  outlines: 107,
+  named: 71,
+  wings: 13,
+  structure: 1,
+  links: 18,
+  works: 4,
+  selectors: 55,
+  floorPlans: 327,
+  points: 1436,
+  outdoors: 15,
+  sysu: 1533,
+  total: 1570
+}
+
+[ world / places ]
+started 1080 672 car 5.379
+tested 3140 bad 0 spans 0
+
+[ world / entries ]
+started 869 534 walk 5.21
+Walked to 67 of 67 doors, total metres 67473
+
+[ world / flight ]
+started 1350 820 flight 5.597
+[
+  {
+    action: 'climb',
+    x: -489.7366323574403,
+    z: -3995.967155860419,
+    alt: 55.99999999999987,
+    mode: 'manual'
+  },
+  {
+    name: '中大中轴草坪',
+    position: 0,
+    alt: 0,
+    mode: 'park',
+    landing: 0.06072507853562578,
+    walk: true,
+    onboard: true,
+    lift: 55.999999997485666
+  },
+  {
+    name: '中大西田径场',
+    position: 0,
+    alt: 0,
+    mode: 'park',
+    landing: 0.06072700396734716,
+    walk: true,
+    onboard: true,
+    lift: 55.99999999748559
+  },
+  {
+    name: '中大东田径场',
+    position: 0,
+    alt: 0,
+    mode: 'park',
+    landing: 0.06072700396734716,
+    walk: true,
+    onboard: true,
+    lift: 55.99999999748546
+  },
+  {
+    name: '南门广场',
+    position: 0,
+    alt: 0,
+    mode: 'park',
+    landing: 0.06072700396734716,
+    walk: true,
+    onboard: true,
+    lift: 55.9999999974855
+  },
+  {
+    name: '勤奋广场',
+    position: 0,
+    alt: 0,
+    mode: 'park',
+    landing: 0.06072700396734716,
+    walk: true,
+    onboard: true,
+    lift: 55.99999999748566
+  },
+  {
+    name: '田径场',
+    position: 0,
+    alt: 0,
+    mode: 'park',
+    landing: 0.06072700396734716,
+    walk: true,
+    onboard: true,
+    lift: 55.99999999748556
+  },
+  {
+    name: '板球场',
+    position: 0,
+    alt: 0,
+    mode: 'park',
+    landing: 0.06072700396734716,
+    walk: true,
+    onboard: true,
+    lift: 55.99999999748565
+  }
+]
+{
+  first: -514.91,
+  passed: 536.5593294404732,
+  back: -514.91,
+  occupied: true,
+  mode: false
+}
+
+[ world / climate ]
+started 1280 768 walk 5.514
+Rain mask 15847 samples, 0 discrepancies
+Exposure 图书馆大堂 0.00, 图书馆台阶 1.00, 体育馆主场 0.00, 体育馆门外 1.00, 训练馆内 0.00, 游泳馆池畔 1.00, 体育馆南阶梯 1.00, 体育馆南前廊 0.00, 看台下风雨跑道 0.00, 同一位置的露天看台 1.00, 中央挑篷 0.00, 南侧露天台阶 1.00, 风雨跑道教材中心 0.00, 上层车道 1.00, 下穿通道 0.00, 北坡 1.00, 南坡 1.00, 南门岗亭 0.00, 天桥 1.00, 桥下 0.00, 广工连廊外 1.00, 广工连廊 0.00, 广工上空 1.00, 主轴草坪 1.00, 校门外 1.00, 北门横梁 0.00
+Verified campus ambience, water, shelter and overpass height
+
+[ world / shoulder ]
+started 1080 659 walk 5.406
+22976 directions at 1436 points; 0 obscured arrivals; 0 intersections
+
+[ world / ceiling ]
+Sampled 6828 boom positions
+started 1176 699 car 5.397
+north -1 4.08 under 4.52
+north 1 4.08 under 4.52
+underpass -1 3.90 under 4.335999999999999
+underpass 1 3.90 under 4.335999999999999
+gate-south -1 2.75 under 3.18
+gate-south 1 2.75 under 3.18
+lan-west -1 4.35 under 5.236
+lan-west 1 4.35 under 5.236
+lan-1 -1 3.30 under 3.731
+lan-1 1 3.30 under 3.731
+lan-east -1 4.35 under 5.236
+lan-east 1 4.35 under 5.236
+foot-overpass -1 4.36 under 5.73
+foot-overpass 1 4.35 under 5.73
+north-skywalk -1 3.40 under 3.838
+north-skywalk 1 3.40 under 3.838
+faculty -1 3.29 under 3.72
+faculty 1 3.29 under 3.72
+class-link -1 3.19 under 3.62
+class-link 1 3.19 under 3.62
+
+[ world / underground ]
+Cross-section and wall samples 3202
+started 902 556 car 5.581
+120 live camera views 0 failures []
+
+[ world / groves ]
+started 1334 841 car 5.793
+19 paths 2287 m 49224 cross checks [] camera 0
+started 390 844 car 5.761
+
+[ world / population ]
+started 1188 740 walk 5.496
+Campus population { walks: 209, pairs: 23, cycles: 41, runners: 12 } total 308
+Sampled 56846 walk points 58742 cycle points 9828 track points 0 blocked []
+Day / dusk / night / rain [
+  [ 6, 44, 308, 181, 2160 ],
+  [ 9, 32, 291, 178, 6911 ],
+  [ 1, 22, 137, 91, 0 ],
+  [ 6, 46, 301, 177, 0 ]
+] hits 0 []
+
+[ world / reflections ]
+started 1232 736 walk 5.711
+desktop west quay below grade 1 168 465365
+desktop through town 0 0 0
+desktop upper sky 0 0 0
+desktop river bridge 1 123 233118
+desktop facing sky 0 0 0
+desktop below water 0 0 0
+desktop night walk 1 154 440363
+desktop economy 0 0 0
+desktop under pressure 0 0 0
+desktop recovery 1 168 465365
+started 859 393 walk 5.11
+touch west quay below grade 1 141 430798
+touch through town 0 0 0
+touch upper sky 0 0 0
+touch river bridge 1 95 201507
+touch facing sky 0 0 0
+touch below water 0 0 0
+touch night walk 1 145 411759
+touch economy 0 0 0
+touch under pressure 0 0 0
+touch recovery 1 196 485725
+
+[ world / quay ]
+{ hazard: 11196, riser: 48 }
+started 990 635 car 5.429
+{
+  distance: 115.98839634284208,
+  falls: 8,
+  climbs: 8,
+  lowest: -1.184,
+  inVehicle: true
+}
+
+[ buildings / study ]
+started 937 616 walk 5.174
+Classrooms and galleries 143 of 143 peak 16.32
+
+[ buildings / studyWings ]
+started 981 627 walk 5.462
+Aisle height samples 3872 {
+  maxGap: 0.057120000000008275,
+  near: [ -321.4496666666666, -3921.615, 0.357, -1.5707963267948966 ],
+  amps: 3680
+}
+Teaching blocks 114 codes, 391 paths, 782 traversals, 0 failed
+
+[ buildings / reading ]
+{
+  seats: 3106,
+  pc: 65,
+  rooms: 45,
+  spots: 70,
+  steps: 140372,
+  connections: 220
+}
+started 1378 806 walk 5.514
+1378 B1 to 6F searches, touch, locate and teaching labels passed
+started 390 844 walk 5.099
+390 B1 to 6F searches, touch, locate and teaching labels passed
+started 844 390 walk 5.318
+844 B1 to 6F searches, touch, locate and teaching labels passed
+
+[ buildings / arena ]
+started 914 620 walk 5.278
+{ movable: 1728, fixed: 3272, tested: 74, failed: 0, metres: 7684 }
+
+[ buildings / training ]
+started 910 658 walk 5.078
+{ samples: 64952, tests: 68, failed: 0, metres: 6102 }
+
+[ buildings / stand ]
+started 908 632 walk 5.076
+{ rooms: 26, routes: 200, failed: 0, metres: 17500 }
+
+[ buildings / residences ]
+started 920 636 walk 5.292
+{ locations: 353, climbs: 40, journeys: 153, failed: 0, metres: 17138 }
+
+[ buildings / studentHub ]
+started 908 632 walk 5.269
+{ rooms: 24, routes: 92, failed: 0, metres: 6848 }
+started 908 632 walk 5.116
+{ rooms: 38, routes: 148, failed: 0, metres: 12816 }
+
+[ buildings / press ]
+started 908 632 walk 5.392
+{ rooms: 15, routes: 56, failed: 0, metres: 4476 }
+
+[ buildings / towers ]
+started 908 632 walk 5.305
+{ rooms: 123, routes: 734, failed: 0, metres: 209956 }
+
+[ buildings / scienceHall ]
+started 908 632 walk 5.026
+{ rooms: 63, routes: 496, failed: 0, metres: 89897 }
+
+[ buildings / plaza ]
+started 908 632 walk 5.376
+{ rooms: 11, routes: 40, failed: 0, metres: 1592 }
+
+[ buildings / northCollege ]
+started 908 632 walk 4.927
+{ rooms: 100, routes: 396, failed: 0, metres: 59433, D114: 66 }
+
+[ buildings / environment ]
+started 908 632 walk 5.55
+{ rooms: 48, routes: 190, failed: 0, metres: 40428 }
+
+[ buildings / science ]
+started 908 632 walk 5.21
+{ rooms: 70, routes: 416, failed: 0, metres: 73993 }
+
+[ buildings / southScience ]
+started 908 632 walk 6.597
+{ rooms: 60, routes: 354, failed: 0, metres: 64667 }
+
+[ controls / layout ]
+17 splash sizes []
+
+[ controls / search ]
+1570 exact place matches, 114 classrooms x 3 formats, 23 other queries
+started 1400 881 walk 6.984
+Scope and lookup checks passed 1400 881
+started 393 852 walk 7.051
+Scope and lookup checks passed 393 852
+started 852 393 walk 5.693
+Scope and lookup checks passed 852 393
+
+[ controls / controls ]
+started 1390 847 car 5.929
+Desktop controls, cameras, movement, pause, weather, indoor and outdoor guidance, flight and landing cancellation OK
+started 390 844 car 6.013
+390x844 simultaneous touch steering/braking, walking, pinch, flight, release and cancel OK
+started 852 393 car 5.534
+852x393 simultaneous touch steering/braking, walking, pinch, flight, release and cancel OK
+started 568 320 car 5.365
+568x320 simultaneous touch steering/braking, walking, pinch, flight, release and cancel OK
+started 768 1024 car 5.413
+768x1024 simultaneous touch steering/braking, walking, pinch, flight, release and cancel OK
+
+[ controls / classMap ]
+started 1390 865 walk 5.849
+[ -372.824276, -3784.98, 8.16, true, '公共教学楼 · E303 教室' ]
+started 393 852 walk 5.942
+[ -372.824276, -3784.98, 8.16, true, '公共教学楼 · E303 教室' ]
+started 852 393 walk 5.68
+[ -372.824276, -3784.98, 8.16, true, '公共教学楼 · E303 教室' ]
+
+[ controls / levelMap ]
+started 1430 874 walk 6.217
+1430 信管 B204 会议室 [ 4.219, true, '信管 B204 会议室' ]
+1430 北学院楼3楼空中连廊 [ 8.438, true, '北学院楼3楼空中连廊' ]
+1430 樱园1号B座2楼梯厅 [ 4.219, true, '樱园1号B座 · 2楼' ]
+1430 档案整理室 [ 8.438, true, '档案整理室' ]
+1430 D座4楼弧窗 [ 12.657, true, '樱园1号D座 · 4楼' ]
+1430 政务学院大堂 [ 0, true, '政务学院大堂' ]
+1430 游泳馆池畔 [ 7.02, true, '综合训练馆 · 双池中央步道' ]
+1430 乒乓球室 [ 0, true, '综合训练馆 · 乒乓球室' ]
+1430 东田径场中央阶前 [ 0, true, '东田径场看台' ]
+1430 东场北2区看台 [ 7.02, true, '东田径场 · 看台' ]
+1430 东场南3区阶前 [ 0, true, '东田径场看台附近' ]
+1430 东场南3区看台 [ 7.02, true, '东田径场 · 看台' ]
+1430 西看台上层北段 [ 13.68, true, '体育馆 · 西侧顶层看台' ]
+1430 东看台中廊中段 [ 7.968, true, '体育馆 · 东侧中层环廊' ]
+1430 体育馆主场 [ 5.04, true, '体育馆 · 主场' ]
+1430 格致园1号楼 · 3梯11楼门厅 [ 31.13454545454546, true, '格致园1号楼 · 3梯11楼门厅' ]
+1430 格致园1号楼 · 4梯首层门厅 [ 0, true, '格致园1号楼 · 4梯首层门厅' ]
+1430 格致园2号楼 · 10楼连廊 [ 28.021090909090912, true, '格致园2号楼 · 10楼连廊' ]
+1430 格致园3号楼 · 3单元7楼回廊 [ 21.041142857142855, true, '格致园3号楼 · 3单元7层回廊' ]
+1430 格致园3号楼 · 2楼阅览廊 [ 3.5068571428571427, true, '格致园3号楼 · 2楼阅览廊' ]
+1430 明德园8号楼 · 7楼回廊 [ 20.998285714285714, true, '明德园8号楼 · 7层回廊' ]
+1430 至善园4号楼 · 5楼回廊 [ 13.815999999999999, true, '至善园4号楼 · 5层回廊' ]
+1430 慎思园7号楼 · 内庭 [ 0, true, '慎思园7号楼 · 内庭' ]
+1430 C403 研究生工作室 [ 14.25, true, '地理学院 · C403 研究生工作室' ]
+1430 A208 专业绘图室 [ 5.04, true, '地理学院 · A208 专业绘图室' ]
+1430 B座城市模型室 [ 18.855, true, '地理学院 · B座城市模型室' ]
+1430 地理学院B座3楼中厅 [ 9.645, true, '地理学院 · B座 3F' ]
+1430 心理学系3楼西厅 [ 6.778, true, '心理学系 · 3F 门厅' ]
+1430 计算机南楼5楼西厅 [ 13.556, true, '计算机学院南楼 · 5F 门厅' ]
+1430 法学院4楼东廊 [ 10.167, true, '法学院 · 4F' ]
+1430 法学院3楼东廊 [ 6.778, true, '法学院长廊' ]
+1430 心理学系5楼东廊 [ 13.556, true, '心理学系 · 5F 回廊' ]
+1430 C305 报告厅 [ 6.778, true, '心理学系 · C305 报告厅' ]
+1430 计算机南楼2楼东廊 [ 3.389, true, '计算机南楼 · 2F 回廊' ]
+1430 D509 室 [ 13.556, true, '计算机学院 · D509 室' ]
+1430 计算机南楼1楼中厅 [ 0, true, '计算机南楼 · 1F 回廊' ]
+1430 超算五层天文展廊 [ 16.34, true, '超算五层天文展廊' ]
+1430 超算三层自然展廊 [ 9.784, true, '超算三层自然展廊' ]
+1430 电子信息四楼展示廊 [ 13.067, true, '电子信息四楼展示廊' ]
+1430 兰园5号B座二层回廊 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+1430 超算二楼南廊 [ 5.606, true, '超算中心 · 二楼展廊' ]
+1430 超算二楼展廊 [ 5.606, true, '超算中心 · 二楼展廊' ]
+1430 超算参观长廊 [ 0, true, '超算参观长廊' ]
+1430 电子信息二层西厅 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+1430 光电展示厅 [ 0, true, '电子信息 · 光电展示厅' ]
+1430 电子信息二层东厅 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+1430 A301 会议室 [ 8.54, true, 'A301 会议室' ]
+1430 行政 B 座大厅 [ 0, true, '行政 B 座 · 1 楼西厅' ]
+1430 行政 B 座3楼东厅 [ 8.54, true, '行政 B 座 · 3 楼东厅' ]
+1430 行政楼餐厅二楼 [ 4.27, true, '行政楼餐厅二楼' ]
+1430 行政 B 座4楼西厅 [ 12.809999999999999, true, '行政 B 座 · 4 楼西厅' ]
+1430 行政中心5楼东连廊 [ 17.08, true, '行政中心 · 5 楼东连廊' ]
+1430 B201 会议室 [ 4.27, true, 'B201 会议室' ]
+1430 兰园1号A座四层回廊 [ 13.98, true, '兰园1号A座 · 4F 回廊' ]
+1430 兰园1号B座二层回廊 [ 4.66, true, '兰园1号B座 · 2F 回廊' ]
+1430 兰园2号三层回廊 [ 9.7, true, '兰园2号 · 3F 回廊' ]
+1430 生命楼、微纳楼平台 [ 4.85, true, '生命楼、微纳楼 · 科研广场' ]
+1430 科研广场阶前 [ 0, true, '科研广场 · 台阶前' ]
+1430 兰园3号七层回廊 [ 29.099999999999998, true, '兰园3号 · 7F 回廊' ]
+1430 兰园3号门厅 [ 0, true, '兰园3号 · 门厅' ]
+1430 兰园4号三楼回廊 [ 9.884, true, '兰园4号 · 3F 回廊' ]
+1430 兰园6号六楼西厅 [ 20.25, true, '兰园6号 · 走廊 6F' ]
+1430 兰园6号圆厅 [ 0, true, '兰园6号 · 圆厅 1F' ]
+1430 358A 讨论室 [ 8.1, true, '兰园6号 · 358A 讨论室' ]
+1430 525 讨论室 [ 16.2, true, '兰园6号 · 525 讨论室' ]
+1430 兰园6号弧形窗廊 [ 12.149999999999999, true, '兰园6号 · 弧窗廊 4F' ]
+1430 南楼 C 座5楼水岸窗 [ 18.36, true, '南实验楼 C 座 · 5F' ]
+1430 矿物标本室 [ 4.59, true, '矿物标本室' ]
+1430 植物阅读室 [ 9.18, true, '植物阅读室' ]
+1430 B404 室外回廊 [ 13.77, true, '南实验楼 B 座 · 4F' ]
+1430 南楼 A 座1楼东窗 [ 0, true, '南实验楼 A 座 · 1F' ]
+1430 B404 会议室 [ 13.77, true, '筱园4号 · B404 会议室' ]
+1430 南楼 B 座三楼 [ 9.18, true, '南实验楼 B 座 · 3F' ]
+1430 南楼 C 座二楼 [ 4.59, true, '南实验楼 C 座 · 2F' ]
+1430 南楼 B 座门厅 [ 0, true, '南实验楼 B 座 · 1F' ]
+1430 科学阅览室 [ 18.576, true, '科学阅览室' ]
+1430 北楼 AB 连廊4层 [ 13.932, true, '北实验楼 · AB 连廊' ]
+1430 北楼 BC 连廊3层 [ 9.288, true, '北实验楼 · BC 连廊' ]
+1430 北楼 C 座楼梯口 [ 4.644, true, '樱园3号C座 · 2楼' ]
+1430 环境楼2楼河景窗 [ 4.644, true, '珠江展廊' ]
+1430 A206 会议室 [ 4.644, true, 'A206 会议室' ]
+1430 地球系统研讨室 [ 18.576, true, '地球系统研讨室' ]
+1430 环境楼观景廊 [ 23.22, true, '环境楼观景廊' ]
+1430 环境楼东窗1楼 [ 0, true, '环境学院 · A 座 1楼' ]
+1430 B103 讲学厅 [ 0, true, '环境学院 · B103' ]
+1430 北楼 A 座门廊 [ 0, true, '北实验楼 A 座门廊' ]
+1430 北院十楼展廊 [ 40.32000000000001, true, '北院十楼展廊' ]
+1430 南院六楼展廊 [ 22.400000000000002, true, '南院六楼展廊' ]
+1430 化材楼北梯厅 [ 13.440000000000001, true, '化材楼北梯厅' ]
+1430 B413 会议室 [ 13.440000000000001, true, 'B413 会议室' ]
+1430 B101 报告厅 [ 0, true, 'B101 报告厅 · 台下' ]
+1430 A301 讲学厅 [ 8.96, true, 'A301 讲学厅' ]
+1430 化材楼二层回廊 [ 4.48, true, '化材楼二层回廊' ]
+1430 化材楼三层回廊 [ 8.96, true, '化材楼三层回廊' ]
+1430 校园媒体实践廊 [ 13.745999999999999, true, '校园媒体实践廊' ]
+1430 202 会议室 [ 4.582, true, '202 会议室' ]
+1430 301 会议室 [ 9.164, true, '301 会议室' ]
+1430 301 室门外 [ 10.214, true, '学生活动中心 · 3F' ]
+1430 社团展示廊 [ 5.107, true, '学生活动中心 · 2F' ]
+1430 校园咖啡 [ 0, true, '校园咖啡' ]
+1430 校园书店 [ 0, true, '校园书店' ]
+1430 门诊楼三层 [ 7.614, true, '门诊部 · 3F 大厅' ]
+1430 门诊楼二层 [ 3.807, true, '门诊部 · 采光廊' ]
+1430 门诊部大厅 [ 0, true, '门诊部 · 1F 大厅' ]
+1430 至善园学生活动中心 [ 8.7, true, '至善园学生活动中心' ]
+1430 至善园社团展廊 [ 13.049999999999999, true, '至善园社团展廊' ]
+1430 明德园自习厅 [ 13.049999999999999, true, '明德园自习厅' ]
+1430 明德园饮食文化廊 [ 8.7, true, '明德园饮食文化廊' ]
+1430 第二食堂 [ 4.35, true, '第二食堂' ]
+1430 第三食堂 [ 0, true, '第三食堂' ]
+1430 行政楼餐厅二楼 [ 4.27, true, '行政楼餐厅二楼' ]
+1430 化材楼四层回廊 [ 13.440000000000001, true, '化材楼四层回廊' ]
+started 393 852 walk 5.363
+393 信管 B204 会议室 [ 4.219, true, '信管 B204 会议室' ]
+393 北学院楼3楼空中连廊 [ 8.438, true, '北学院楼3楼空中连廊' ]
+393 樱园1号B座2楼梯厅 [ 4.219, true, '樱园1号B座 · 2楼' ]
+393 档案整理室 [ 8.438, true, '档案整理室' ]
+393 D座4楼弧窗 [ 12.657, true, '樱园1号D座 · 4楼' ]
+393 政务学院大堂 [ 0, true, '政务学院大堂' ]
+393 游泳馆池畔 [ 7.02, true, '综合训练馆 · 双池中央步道' ]
+393 乒乓球室 [ 0, true, '综合训练馆 · 乒乓球室' ]
+393 东田径场中央阶前 [ 0, true, '东田径场看台' ]
+393 东场北2区看台 [ 7.02, true, '东田径场 · 看台' ]
+393 东场南3区阶前 [ 0, true, '东田径场看台附近' ]
+393 东场南3区看台 [ 7.02, true, '东田径场 · 看台' ]
+393 西看台上层北段 [ 13.68, true, '体育馆 · 西侧顶层看台' ]
+393 东看台中廊中段 [ 7.968, true, '体育馆 · 东侧中层环廊' ]
+393 体育馆主场 [ 5.04, true, '体育馆 · 主场' ]
+393 格致园1号楼 · 3梯11楼门厅 [ 31.13454545454546, true, '格致园1号楼 · 3梯11楼门厅' ]
+393 格致园1号楼 · 4梯首层门厅 [ 0, true, '格致园1号楼 · 4梯首层门厅' ]
+393 格致园2号楼 · 10楼连廊 [ 28.021090909090912, true, '格致园2号楼 · 10楼连廊' ]
+393 格致园3号楼 · 3单元7楼回廊 [ 21.041142857142855, true, '格致园3号楼 · 3单元7层回廊' ]
+393 格致园3号楼 · 2楼阅览廊 [ 3.5068571428571427, true, '格致园3号楼 · 2楼阅览廊' ]
+393 明德园8号楼 · 7楼回廊 [ 20.998285714285714, true, '明德园8号楼 · 7层回廊' ]
+393 至善园4号楼 · 5楼回廊 [ 13.815999999999999, true, '至善园4号楼 · 5层回廊' ]
+393 慎思园7号楼 · 内庭 [ 0, true, '慎思园7号楼 · 内庭' ]
+393 C403 研究生工作室 [ 14.25, true, '地理学院 · C403 研究生工作室' ]
+393 A208 专业绘图室 [ 5.04, true, '地理学院 · A208 专业绘图室' ]
+393 B座城市模型室 [ 18.855, true, '地理学院 · B座城市模型室' ]
+393 地理学院B座3楼中厅 [ 9.645, true, '地理学院 · B座 3F' ]
+393 心理学系3楼西厅 [ 6.778, true, '心理学系 · 3F 门厅' ]
+393 计算机南楼5楼西厅 [ 13.556, true, '计算机学院南楼 · 5F 门厅' ]
+393 法学院4楼东廊 [ 10.167, true, '法学院 · 4F' ]
+393 法学院3楼东廊 [ 6.778, true, '法学院长廊' ]
+393 心理学系5楼东廊 [ 13.556, true, '心理学系 · 5F 回廊' ]
+393 C305 报告厅 [ 6.778, true, '心理学系 · C305 报告厅' ]
+393 计算机南楼2楼东廊 [ 3.389, true, '计算机南楼 · 2F 回廊' ]
+393 D509 室 [ 13.556, true, '计算机学院 · D509 室' ]
+393 计算机南楼1楼中厅 [ 0, true, '计算机南楼 · 1F 回廊' ]
+393 超算五层天文展廊 [ 16.34, true, '超算五层天文展廊' ]
+393 超算三层自然展廊 [ 9.784, true, '超算三层自然展廊' ]
+393 电子信息四楼展示廊 [ 13.067, true, '电子信息四楼展示廊' ]
+393 兰园5号B座二层回廊 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+393 超算二楼南廊 [ 5.606, true, '超算中心 · 二楼展廊' ]
+393 超算二楼展廊 [ 5.606, true, '超算中心 · 二楼展廊' ]
+393 超算参观长廊 [ 0, true, '超算参观长廊' ]
+393 电子信息二层西厅 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+393 光电展示厅 [ 0, true, '电子信息 · 光电展示厅' ]
+393 电子信息二层东厅 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+393 A301 会议室 [ 8.54, true, 'A301 会议室' ]
+393 行政 B 座大厅 [ 0, true, '行政 B 座 · 1 楼西厅' ]
+393 行政 B 座3楼东厅 [ 8.54, true, '行政 B 座 · 3 楼东厅' ]
+393 行政楼餐厅二楼 [ 4.27, true, '行政楼餐厅二楼' ]
+393 行政 B 座4楼西厅 [ 12.809999999999999, true, '行政 B 座 · 4 楼西厅' ]
+393 行政中心5楼东连廊 [ 17.08, true, '行政中心 · 5 楼东连廊' ]
+393 B201 会议室 [ 4.27, true, 'B201 会议室' ]
+393 兰园1号A座四层回廊 [ 13.98, true, '兰园1号A座 · 4F 回廊' ]
+393 兰园1号B座二层回廊 [ 4.66, true, '兰园1号B座 · 2F 回廊' ]
+393 兰园2号三层回廊 [ 9.7, true, '兰园2号 · 3F 回廊' ]
+393 生命楼、微纳楼平台 [ 4.85, true, '生命楼、微纳楼 · 科研广场' ]
+393 科研广场阶前 [ 0, true, '科研广场 · 台阶前' ]
+393 兰园3号七层回廊 [ 29.099999999999998, true, '兰园3号 · 7F 回廊' ]
+393 兰园3号门厅 [ 0, true, '兰园3号 · 门厅' ]
+393 兰园4号三楼回廊 [ 9.884, true, '兰园4号 · 3F 回廊' ]
+393 兰园6号六楼西厅 [ 20.25, true, '兰园6号 · 走廊 6F' ]
+393 兰园6号圆厅 [ 0, true, '兰园6号 · 圆厅 1F' ]
+393 358A 讨论室 [ 8.1, true, '兰园6号 · 358A 讨论室' ]
+393 525 讨论室 [ 16.2, true, '兰园6号 · 525 讨论室' ]
+393 兰园6号弧形窗廊 [ 12.149999999999999, true, '兰园6号 · 弧窗廊 4F' ]
+393 南楼 C 座5楼水岸窗 [ 18.36, true, '南实验楼 C 座 · 5F' ]
+393 矿物标本室 [ 4.59, true, '矿物标本室' ]
+393 植物阅读室 [ 9.18, true, '植物阅读室' ]
+393 B404 室外回廊 [ 13.77, true, '南实验楼 B 座 · 4F' ]
+393 南楼 A 座1楼东窗 [ 0, true, '南实验楼 A 座 · 1F' ]
+393 B404 会议室 [ 13.77, true, '筱园4号 · B404 会议室' ]
+393 南楼 B 座三楼 [ 9.18, true, '南实验楼 B 座 · 3F' ]
+393 南楼 C 座二楼 [ 4.59, true, '南实验楼 C 座 · 2F' ]
+393 南楼 B 座门厅 [ 0, true, '南实验楼 B 座 · 1F' ]
+393 科学阅览室 [ 18.576, true, '科学阅览室' ]
+393 北楼 AB 连廊4层 [ 13.932, true, '北实验楼 · AB 连廊' ]
+393 北楼 BC 连廊3层 [ 9.288, true, '北实验楼 · BC 连廊' ]
+393 北楼 C 座楼梯口 [ 4.644, true, '樱园3号C座 · 2楼' ]
+393 环境楼2楼河景窗 [ 4.644, true, '珠江展廊' ]
+393 A206 会议室 [ 4.644, true, 'A206 会议室' ]
+393 地球系统研讨室 [ 18.576, true, '地球系统研讨室' ]
+393 环境楼观景廊 [ 23.22, true, '环境楼观景廊' ]
+393 环境楼东窗1楼 [ 0, true, '环境学院 · A 座 1楼' ]
+393 B103 讲学厅 [ 0, true, '环境学院 · B103' ]
+393 北楼 A 座门廊 [ 0, true, '北实验楼 A 座门廊' ]
+393 北院十楼展廊 [ 40.32000000000001, true, '北院十楼展廊' ]
+393 南院六楼展廊 [ 22.400000000000002, true, '南院六楼展廊' ]
+393 化材楼北梯厅 [ 13.440000000000001, true, '化材楼北梯厅' ]
+393 B413 会议室 [ 13.440000000000001, true, 'B413 会议室' ]
+393 B101 报告厅 [ 0, true, 'B101 报告厅 · 台下' ]
+393 A301 讲学厅 [ 8.96, true, 'A301 讲学厅' ]
+393 化材楼二层回廊 [ 4.48, true, '化材楼二层回廊' ]
+393 化材楼三层回廊 [ 8.96, true, '化材楼三层回廊' ]
+393 校园媒体实践廊 [ 13.745999999999999, true, '校园媒体实践廊' ]
+393 202 会议室 [ 4.582, true, '202 会议室' ]
+393 301 会议室 [ 9.164, true, '301 会议室' ]
+393 301 室门外 [ 10.214, true, '学生活动中心 · 3F' ]
+393 社团展示廊 [ 5.107, true, '学生活动中心 · 2F' ]
+393 校园咖啡 [ 0, true, '校园咖啡' ]
+393 校园书店 [ 0, true, '校园书店' ]
+393 门诊楼三层 [ 7.614, true, '门诊部 · 3F 大厅' ]
+393 门诊楼二层 [ 3.807, true, '门诊部 · 采光廊' ]
+393 门诊部大厅 [ 0, true, '门诊部 · 1F 大厅' ]
+393 至善园学生活动中心 [ 8.7, true, '至善园学生活动中心' ]
+393 至善园社团展廊 [ 13.049999999999999, true, '至善园社团展廊' ]
+393 明德园自习厅 [ 13.049999999999999, true, '明德园自习厅' ]
+393 明德园饮食文化廊 [ 8.7, true, '明德园饮食文化廊' ]
+393 第二食堂 [ 4.35, true, '第二食堂' ]
+393 第三食堂 [ 0, true, '第三食堂' ]
+393 行政楼餐厅二楼 [ 4.27, true, '行政楼餐厅二楼' ]
+393 化材楼四层回廊 [ 13.440000000000001, true, '化材楼四层回廊' ]
+started 852 393 walk 5.267
+852 信管 B204 会议室 [ 4.219, true, '信管 B204 会议室' ]
+852 北学院楼3楼空中连廊 [ 8.438, true, '北学院楼3楼空中连廊' ]
+852 樱园1号B座2楼梯厅 [ 4.219, true, '樱园1号B座 · 2楼' ]
+852 档案整理室 [ 8.438, true, '档案整理室' ]
+852 D座4楼弧窗 [ 12.657, true, '樱园1号D座 · 4楼' ]
+852 政务学院大堂 [ 0, true, '政务学院大堂' ]
+852 游泳馆池畔 [ 7.02, true, '综合训练馆 · 双池中央步道' ]
+852 乒乓球室 [ 0, true, '综合训练馆 · 乒乓球室' ]
+852 东田径场中央阶前 [ 0, true, '东田径场看台' ]
+852 东场北2区看台 [ 7.02, true, '东田径场 · 看台' ]
+852 东场南3区阶前 [ 0, true, '东田径场看台附近' ]
+852 东场南3区看台 [ 7.02, true, '东田径场 · 看台' ]
+852 西看台上层北段 [ 13.68, true, '体育馆 · 西侧顶层看台' ]
+852 东看台中廊中段 [ 7.968, true, '体育馆 · 东侧中层环廊' ]
+852 体育馆主场 [ 5.04, true, '体育馆 · 主场' ]
+852 格致园1号楼 · 3梯11楼门厅 [ 31.13454545454546, true, '格致园1号楼 · 3梯11楼门厅' ]
+852 格致园1号楼 · 4梯首层门厅 [ 0, true, '格致园1号楼 · 4梯首层门厅' ]
+852 格致园2号楼 · 10楼连廊 [ 28.021090909090912, true, '格致园2号楼 · 10楼连廊' ]
+852 格致园3号楼 · 3单元7楼回廊 [ 21.041142857142855, true, '格致园3号楼 · 3单元7层回廊' ]
+852 格致园3号楼 · 2楼阅览廊 [ 3.5068571428571427, true, '格致园3号楼 · 2楼阅览廊' ]
+852 明德园8号楼 · 7楼回廊 [ 20.998285714285714, true, '明德园8号楼 · 7层回廊' ]
+852 至善园4号楼 · 5楼回廊 [ 13.815999999999999, true, '至善园4号楼 · 5层回廊' ]
+852 慎思园7号楼 · 内庭 [ 0, true, '慎思园7号楼 · 内庭' ]
+852 C403 研究生工作室 [ 14.25, true, '地理学院 · C403 研究生工作室' ]
+852 A208 专业绘图室 [ 5.04, true, '地理学院 · A208 专业绘图室' ]
+852 B座城市模型室 [ 18.855, true, '地理学院 · B座城市模型室' ]
+852 地理学院B座3楼中厅 [ 9.645, true, '地理学院 · B座 3F' ]
+852 心理学系3楼西厅 [ 6.778, true, '心理学系 · 3F 门厅' ]
+852 计算机南楼5楼西厅 [ 13.556, true, '计算机学院南楼 · 5F 门厅' ]
+852 法学院4楼东廊 [ 10.167, true, '法学院 · 4F' ]
+852 法学院3楼东廊 [ 6.778, true, '法学院长廊' ]
+852 心理学系5楼东廊 [ 13.556, true, '心理学系 · 5F 回廊' ]
+852 C305 报告厅 [ 6.778, true, '心理学系 · C305 报告厅' ]
+852 计算机南楼2楼东廊 [ 3.389, true, '计算机南楼 · 2F 回廊' ]
+852 D509 室 [ 13.556, true, '计算机学院 · D509 室' ]
+852 计算机南楼1楼中厅 [ 0, true, '计算机南楼 · 1F 回廊' ]
+852 超算五层天文展廊 [ 16.34, true, '超算五层天文展廊' ]
+852 超算三层自然展廊 [ 9.784, true, '超算三层自然展廊' ]
+852 电子信息四楼展示廊 [ 13.067, true, '电子信息四楼展示廊' ]
+852 兰园5号B座二层回廊 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+852 超算二楼南廊 [ 5.606, true, '超算中心 · 二楼展廊' ]
+852 超算二楼展廊 [ 5.606, true, '超算中心 · 二楼展廊' ]
+852 超算参观长廊 [ 0, true, '超算参观长廊' ]
+852 电子信息二层西厅 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+852 光电展示厅 [ 0, true, '电子信息 · 光电展示厅' ]
+852 电子信息二层东厅 [ 5.606, true, '兰园5号B座 · 二层回廊' ]
+852 A301 会议室 [ 8.54, true, 'A301 会议室' ]
+852 行政 B 座大厅 [ 0, true, '行政 B 座 · 1 楼西厅' ]
+852 行政 B 座3楼东厅 [ 8.54, true, '行政 B 座 · 3 楼东厅' ]
+852 行政楼餐厅二楼 [ 4.27, true, '行政楼餐厅二楼' ]
+852 行政 B 座4楼西厅 [ 12.809999999999999, true, '行政 B 座 · 4 楼西厅' ]
+852 行政中心5楼东连廊 [ 17.08, true, '行政中心 · 5 楼东连廊' ]
+852 B201 会议室 [ 4.27, true, 'B201 会议室' ]
+852 兰园1号A座四层回廊 [ 13.98, true, '兰园1号A座 · 4F 回廊' ]
+852 兰园1号B座二层回廊 [ 4.66, true, '兰园1号B座 · 2F 回廊' ]
+852 兰园2号三层回廊 [ 9.7, true, '兰园2号 · 3F 回廊' ]
+852 生命楼、微纳楼平台 [ 4.85, true, '生命楼、微纳楼 · 科研广场' ]
+852 科研广场阶前 [ 0, true, '科研广场 · 台阶前' ]
+852 兰园3号七层回廊 [ 29.099999999999998, true, '兰园3号 · 7F 回廊' ]
+852 兰园3号门厅 [ 0, true, '兰园3号 · 门厅' ]
+852 兰园4号三楼回廊 [ 9.884, true, '兰园4号 · 3F 回廊' ]
+852 兰园6号六楼西厅 [ 20.25, true, '兰园6号 · 走廊 6F' ]
+852 兰园6号圆厅 [ 0, true, '兰园6号 · 圆厅 1F' ]
+852 358A 讨论室 [ 8.1, true, '兰园6号 · 358A 讨论室' ]
+852 525 讨论室 [ 16.2, true, '兰园6号 · 525 讨论室' ]
+852 兰园6号弧形窗廊 [ 12.149999999999999, true, '兰园6号 · 弧窗廊 4F' ]
+852 南楼 C 座5楼水岸窗 [ 18.36, true, '南实验楼 C 座 · 5F' ]
+852 矿物标本室 [ 4.59, true, '矿物标本室' ]
+852 植物阅读室 [ 9.18, true, '植物阅读室' ]
+852 B404 室外回廊 [ 13.77, true, '南实验楼 B 座 · 4F' ]
+852 南楼 A 座1楼东窗 [ 0, true, '南实验楼 A 座 · 1F' ]
+852 B404 会议室 [ 13.77, true, '筱园4号 · B404 会议室' ]
+852 南楼 B 座三楼 [ 9.18, true, '南实验楼 B 座 · 3F' ]
+852 南楼 C 座二楼 [ 4.59, true, '南实验楼 C 座 · 2F' ]
+852 南楼 B 座门厅 [ 0, true, '南实验楼 B 座 · 1F' ]
+852 科学阅览室 [ 18.576, true, '科学阅览室' ]
+852 北楼 AB 连廊4层 [ 13.932, true, '北实验楼 · AB 连廊' ]
+852 北楼 BC 连廊3层 [ 9.288, true, '北实验楼 · BC 连廊' ]
+852 北楼 C 座楼梯口 [ 4.644, true, '樱园3号C座 · 2楼' ]
+852 环境楼2楼河景窗 [ 4.644, true, '珠江展廊' ]
+852 A206 会议室 [ 4.644, true, 'A206 会议室' ]
+852 地球系统研讨室 [ 18.576, true, '地球系统研讨室' ]
+852 环境楼观景廊 [ 23.22, true, '环境楼观景廊' ]
+852 环境楼东窗1楼 [ 0, true, '环境学院 · A 座 1楼' ]
+852 B103 讲学厅 [ 0, true, '环境学院 · B103' ]
+852 北楼 A 座门廊 [ 0, true, '北实验楼 A 座门廊' ]
+852 北院十楼展廊 [ 40.32000000000001, true, '北院十楼展廊' ]
+852 南院六楼展廊 [ 22.400000000000002, true, '南院六楼展廊' ]
+852 化材楼北梯厅 [ 13.440000000000001, true, '化材楼北梯厅' ]
+852 B413 会议室 [ 13.440000000000001, true, 'B413 会议室' ]
+852 B101 报告厅 [ 0, true, 'B101 报告厅 · 台下' ]
+852 A301 讲学厅 [ 8.96, true, 'A301 讲学厅' ]
+852 化材楼二层回廊 [ 4.48, true, '化材楼二层回廊' ]
+852 化材楼三层回廊 [ 8.96, true, '化材楼三层回廊' ]
+852 校园媒体实践廊 [ 13.745999999999999, true, '校园媒体实践廊' ]
+852 202 会议室 [ 4.582, true, '202 会议室' ]
+852 301 会议室 [ 9.164, true, '301 会议室' ]
+852 301 室门外 [ 10.214, true, '学生活动中心 · 3F' ]
+852 社团展示廊 [ 5.107, true, '学生活动中心 · 2F' ]
+852 校园咖啡 [ 0, true, '校园咖啡' ]
+852 校园书店 [ 0, true, '校园书店' ]
+852 门诊楼三层 [ 7.614, true, '门诊部 · 3F 大厅' ]
+852 门诊楼二层 [ 3.807, true, '门诊部 · 采光廊' ]
+852 门诊部大厅 [ 0, true, '门诊部 · 1F 大厅' ]
+852 至善园学生活动中心 [ 8.7, true, '至善园学生活动中心' ]
+852 至善园社团展廊 [ 13.049999999999999, true, '至善园社团展廊' ]
+852 明德园自习厅 [ 13.049999999999999, true, '明德园自习厅' ]
+852 明德园饮食文化廊 [ 8.7, true, '明德园饮食文化廊' ]
+852 第二食堂 [ 4.35, true, '第二食堂' ]
+852 第三食堂 [ 0, true, '第三食堂' ]
+852 行政楼餐厅二楼 [ 4.27, true, '行政楼餐厅二楼' ]
+852 化材楼四层回廊 [ 13.440000000000001, true, '化材楼四层回廊' ]
+
+[ travel / passages ]
+started 980 620 walk 5.445
+{ paths: 4169, traversals: 8338, metres: 154622, failed: 0 }
+
+[ travel / journeys ]
+9,920 条通过。逐条结果见 路线测试.csv。
+started 1120 685 car 5.547
+✓ north-library 625/627 peak 0 maxDeviation 1.77
+✓ library-north 625/627 peak 0 maxDeviation 1.77
+✓ north-residence 1969/1971 peak 0 maxDeviation 1.77
+✓ north-engineering 1261/1263 peak 0 maxDeviation 4.6
+✓ north-gdut 5746/5748 peak 0 maxDeviation 1.71
+✓ gdut-north 5746/5748 peak 0 maxDeviation 1.68
+✓ north-stadium 905/907 peak 0 maxDeviation 1.77
+✓ west-ring 147/149 peak 0 maxDeviation 1.66
+✓ west-ring-return 147/149 peak 0 maxDeviation 1.68
+✓ living-ring 97/99 peak 0 maxDeviation 1.62
+✓ living-ring-return 97/99 peak 0 maxDeviation 1.7
+✓ via-underpass 233/235 peak 0 maxDeviation 0.78
+✓ via-underpass-return 233/235 peak 0 maxDeviation 0.81
+✓ lan5-west-1 97/99 peak 0 maxDeviation 0
+
+[ release / release ]
+started 1440 900 car 5.111
+file car [ 1440, 900 ] 0 requests
+started 393 852 walk 5.194
+file walk [ 393, 852 ] 0 requests
+started 852 393 flight 5.045
+file flight [ 852, 393 ] 0 requests
+started 1220 822 car 5.199
+HTTP car [ 1220, 822 ] 43 requests
+
+[ release / guideEntry ]
+started 1390 836 walk 5.216
+walk 北门牌坊附近 E505 教室 OK
+started 393 852 car 5.279
+car 逸仙大道 B625 会议室 OK
+started 852 393 flight 5.3
+flight 中轴草坪 谷河水杉径 OK
+started 393 852 walk 5.192
+walk 北门牌坊附近 未收录的地点 OK
+
+[ release / recovery ]
+Asset failure surfaced, recovered in low quality
+Context loss surfaced, recovered in low quality
+Normal reload restored the quality choice and retained mute
+
+[ test-guideDelivered ]
+> university-town-map@1.0.0 guide
+> node art/sysu/handbook.mjs
+
+Wrote ../交付/中大东校园导览.html 8177124 bytes, 33 views, 1533 places, 5 test groups
+
+> university-town-map@1.0.0 test:guide
+> node tests/handbook.mjs && node tests/staticGuide.mjs
+
+1440 900 sections 8 photos 33 addresses 1533 offline true
+393 852 sections 8 photos 33 addresses 1533 offline true
+852 393 sections 8 photos 33 addresses 1533 offline true
+320 568 sections 8 photos 33 addresses 1533 offline true
+768 1024 sections 8 photos 33 addresses 1533 offline true
+Static guide 1533 links, B625/6F, car, 44 same-origin requests
+大学城地图-源码.zip 556 verified inputs 181494668
+大学城地图-网页版.zip 60 verified inputs 24895772
+b124b58649a36ac9142c38a664d5dc69bee09f8b6c88258d474b7862e35b8fa3  大学城地图.html
+3a85a43e09fc45bfb04d24ee40d52a60488b88fcc45928b94c801171ede246d9  大学城地图.blend
+05711fa0f62ba5953f4f5538470705803bd2f2515a290431bd9a860432e9d206  大学城地图-源码.zip
+747fcaab97a8c5d58f459bdb9db1c0881cd58bace70434fbf3c4e0aef4383375  大学城地图-网页版.zip
+3d4efc5ed8eb80bf8a1d86aeb0080a6efcbee13f2ea2b82731498cece5c7acce  中大东校园导览.html
+
+大学城地图.html: OK
+大学城地图.blend: OK
+大学城地图-源码.zip: OK
+大学城地图-网页版.zip: OK
+中大东校园导览.html: OK
+
+[ test-offlineZip ]
+Static site verified 60
+Source verified 556
+Differences vs full rebuild ['campus-drive/docs/重建与验收.md', 'campus-drive/tests/webkit.mjs']
+
+added 98 packages in 3s
+
+> university-town-map@1.0.0 lint
+> eslint src
+
+
+> university-town-map@1.0.0 format:check
+> prettier --check "src/**/*.js" "tests/*.mjs" "art/sysu/*.mjs" "art/sysu/guide/*.{mjs,js,css}" build*.mjs serve*.mjs eslint.config.mjs
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> university-town-map@1.0.0 build
+> node build.mjs --all
+
+Built single-file game 35740874
+Built web game in dist/web
+FINAL-HTML-IDENTICAL
+Static guide 1533 links, B625/6F, car, 44 same-origin requests
+started 1440 900 car 5.462
+file car [ 1440, 900 ] 0 requests
+started 393 852 walk 5.142
+file walk [ 393, 852 ] 0 requests
+started 852 393 flight 5.361
+file flight [ 852, 393 ] 0 requests
+started 1220 822 car 5.332
+HTTP car [ 1220, 822 ] 43 requests
+VERIFIED
+
+[ test-cold2 ]
+added 98 packages in 4s
+
+> university-town-map@1.0.0 lint
+> eslint src
+
+
+> university-town-map@1.0.0 build
+> node build.mjs --all
+
+Built single-file game 35740874
+Built web game in dist/web
+started 1440 900 car 5.842
+file car [ 1440, 900 ] 0 requests
+started 393 852 walk 5.464
+file walk [ 393, 852 ] 0 requests
+started 852 393 flight 5.489
+file flight [ 852, 393 ] 0 requests
+started 1220 822 car 5.534
+HTTP car [ 1220, 822 ] 43 requests
+REBUILT
+
+[ test-snapshotFinal ]
+entries 2564 first ['gdut-drive/.gitignore', 'gdut-drive/BASIS-LICENSE.txt']
+2564 snapshot files and 3 Blender files verified
+
+[ test-webkitFinal ]
+tests/webkit.mjs 34ms
+
+> university-town-map@1.0.0 format:check
+> prettier --check "src/**/*.js" "tests/*.mjs" "art/sysu/*.mjs" "art/sysu/guide/*.{mjs,js,css}" build*.mjs serve*.mjs eslint.config.mjs
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> university-town-map@1.0.0 lint
+> eslint src
+
+WebKit 27.2
+open webkit-car-1276 file
+PASS {"mode":"car","width":1276,"height":801,"mobile":false,"http":false,"pin":"","gl":true,"loadMs":6045,"requests":0,"size":[1276,801]}
+open webkit-walk-393 web
+PASS {"mode":"walk","width":393,"height":852,"mobile":true,"http":true,"pin":"E505 教室","gl":true,"loadMs":5429,"requests":43,"size":[628,1363]}
+open webkit-flight-852 web
+PASS {"mode":"flight","width":852,"height":393,"mobile":true,"http":true,"pin":"","gl":true,"loadMs":5554,"requests":43,"size":[1363,628]}
+open webkit-walk-390 file
+PASS {"mode":"walk","width":390,"height":844,"mobile":true,"http":false,"pin":"B625 会议室","gl":true,"loadMs":5159,"requests":0,"size":[624,1350]}
+open webkit-car-844 file
+PASS {"mode":"car","width":844,"height":390,"mobile":true,"http":false,"pin":"","gl":true,"loadMs":5149,"requests":0,"size":[1350,624]}
+open webkit-flight-1340 file
+PASS {"mode":"flight","width":1340,"height":810,"mobile":false,"http":false,"pin":"谷河水杉径","gl":true,"loadMs":5237,"requests":0,"size":[1340,810]}

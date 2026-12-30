@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173b32">
+<title>大学城地图 · 中山大学东校园</title><link rel="icon" href="data:,">
+<style>/*css*/</style>
+</head>
+<body>
+<canvas id="world" aria-label="广州大学城三维场景"></canvas>
+<div id="sceneFade" aria-hidden="true"></div>
+<div id="loading" aria-busy="false">
+  <!--start-photo-->
+  <div class="coverShade"></div>
+  <header class="coverTitle">
+    <div class="pin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>广州 · 小谷围岛</div>
+    <h1>大学城地图</h1>
+    <p>中山大学<span>广州校区东校园</span></p>
+  </header>
+  <section id="vehicleSelect" aria-label="选择出发方式">
+    <button id="carStart" type="button"><svg viewBox="0 0 32 32"><path d="M4 14l3.5-8h17l3.5 8M4 14h24l2 3v7H2v-7ZM6 19h4m12 0h4M5 24v3m22-3v3"/></svg><span>开车</span></button>
+    <button id="walkStart" type="button"><svg viewBox="0 0 32 32"><circle cx="18" cy="5.5" r="2.7"/><path d="m8 18 2-6 6-2 4 5 5 2m-9-7-2 9 5 3 2 7m-7-10-2 5-5 5"/></svg><span>走路</span></button>
+    <button id="flightStart" type="button"><svg viewBox="0 0 32 32"><path d="M7 6h22M18 6v5M3 10l2 6 7 1v-6h9c4 0 8 4 8 9 0 2-2 3-5 3h-7l-5-6m5 6v4m7-4v4m-12 0h16l2-2M22 12v6h6M2 14h5"/></svg><span>直升机</span></button>
+  </section>
+  <div id="startError" class="departure" role="alert" hidden><p id="errorMessage"></p><button id="startRetry">重新加载</button></div>
+  <div id="startProgress" class="departure" role="status" hidden>
+    <div><span id="loadingText">正在准备校园…</span><b id="loaded">0%</b></div>
+    <progress max="100" value="0" id="progress" aria-labelledby="loadingText"></progress>
+    <p id="startTip"></p>
+  </div>
+  <small class="attribution">非官方校园漫游　 ·　地图数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者</a></small>
+</div>
+<script>/*start*/</script>
+<div id="hud" hidden>
+  <button id="location" class="panel" title="打开地图 (M)">
+    <svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+    <span><small id="campus"></small><b id="street"></b></span>
+  </button>
+  <div id="modes" class="panel" role="group" aria-label="出行方式">
+    <button id="carMode">开车</button><button id="walkMode">走路</button><button id="airMode">直升机</button>
+  </div>
+  <div id="toolbar" class="panel">
+    <button id="day" aria-label="切换日照" title="日照 (T)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+    <button id="view" aria-label="切换视角" title="切换视角 (C)"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+    <button id="pause" aria-label="暂停与设置" title="暂停与设置 (Esc)"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.6"/></svg></button>
+  </div>
+  <button id="guidance" class="panel" hidden><b id="guideName"></b><span id="meters"></span></button>
+  <button id="radar" aria-label="打开大学城地图" title="地图 (M)"><canvas width="392" height="392" id="mini"></canvas><b>M</b></button>
+  <div id="metrics" class="panel"><span id="alt"></span><b id="speed">0</b><small>km/h</small></div>
+  <div id="helpbar" class="panel"><span><kbd>WASD</kbd> 移动</span><button id="openMap"><kbd>M</kbd> 地图</button><button id="cam"><kbd>C</kbd> 视角</button><button id="reset"><kbd>R</kbd> 复位</button><button id="help"><kbd>H</kbd> 帮助</button></div>
+  <button id="interact"><kbd>E</kbd><span>下车</span></button>
+  <div id="toast" role="status"></div>
+  <output id="fps" hidden></output>
+</div>
+<div id="touch" hidden>
+  <div id="stick" aria-label="移动摇杆"><span></span></div>
+  <div id="pads"><button id="up">刹车</button><button id="down">下降</button></div>
+</div>
+<button id="restore" aria-label="显示界面" hidden>显示</button>
+<dialog id="settings" aria-labelledby="helpTitle">
+ <div class="title"><h2 id="helpTitle">已暂停</h2><button class="close" aria-label="继续漫游">×</button></div>
+ <div class="guide">
+  <p><b>开车</b><span>W 加速，S 刹车或倒车，A / D 转向，空格手刹。停稳按 E 下车。</span></p>
+  <p><b>走路</b><span>WASD 移动，Shift 加速。靠近车按 E 上车，R 回到原车。</span></p>
+  <p><b>直升机</b><span>W / S 前后，A / D 转向，Q / E 侧移，空格升，Shift 降。X 降落，再按一次离机。</span></p>
+  <p><b>通用</b><span>鼠标或滑动环顾，M 地图，C 视角，B 切换飞行，J 清屏。手机用左摇杆移动。</span></p>
+ </div>
+ <div class="setting"><label for="quality">画质</label><select id="quality"><option value="auto">自动</option><option value="low">流畅</option><option value="high">高清</option><option value="ultra">极致</option></select><label><input type="checkbox" id="fpsCheck"> 帧率</label></div>
+ <div class="setting"><button id="light">日照</button><button id="weather">天气</button><button id="sound">声音</button><button id="clean">清屏</button><button id="full">全屏</button></div>
+ <button class="primary" id="resume">继续漫游</button>
+</dialog>
+<dialog id="atlas" aria-label="大学城地图">
+ <div class="mapArea"><canvas id="chart" aria-label="可缩放拖动的校园地图"></canvas>
+ <div class="floors" id="levels" role="group" aria-label="选择楼层" hidden>
+   <span>教学楼</span><button type="button" data-floor="1">1F</button><button type="button" data-floor="2">2F</button><button type="button" data-floor="3">3F</button><button type="button" data-floor="4">4F</button><button type="button" data-floor="5">5F</button><button type="button" data-floor="6">6F</button><button type="button" data-floor="7">7F</button><button type="button" data-floor="8" hidden>8F</button><button type="button" data-floor="9" hidden>9F</button><button type="button" data-floor="10" hidden>10F</button><button type="button" data-floor="11" hidden>11F</button>
+ </div>
+ <div class="scale"><button id="zoomIn" aria-label="放大">＋</button><button id="zoomOut" aria-label="缩小">−</button><button id="locate">定位</button></div>
+ <small>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者</a>　游戏示意</small></div>
+ <aside><div class="title"><h2>大学城地图</h2><button class="close" aria-label="关闭地图">×</button></div>
+ <div class="cities"><button data-area="sysu">中大</button><button data-area="gdut">广工</button><button data-area="town">全岛</button></div>
+ <input type="search" id="find" placeholder="搜索校门、楼宇或教室号" aria-label="搜索地点">
+ <div id="places"></div><footer><b id="selected"></b><small id="distance"></small>
+ <div><button id="route">指路</button><button id="go" class="primary">移至附近</button></div></footer>
+ </aside>
+</dialog>
+<!--menus-->
+<script>window.campusStart.attach(()=>{
+/*game*/
+})</script></body></html>

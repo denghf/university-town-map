@@ -1,0 +1,316 @@
+{
+  "summary": {
+    "materials": 11,
+    "meshes": 38,
+    "palm": 2400,
+    "reversed": 0,
+    "sides": 26676,
+    "badEdges": 0
+  },
+  "records": [
+    {
+      "name": "负一至六层地面与楼洞",
+      "kind": "SYSU_interior_library",
+      "triangles": 600,
+      "flat": 316,
+      "edges": 284,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts4",
+      "triangles": 2472,
+      "flat": 1232,
+      "edges": 1240,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts0",
+      "triangles": 1821,
+      "flat": 945,
+      "edges": 876,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts0",
+      "triangles": 1821,
+      "flat": 945,
+      "edges": 876,
+      "wrong": 0
+    },
+    {
+      "name": "场地运动地胶、木地板与近地阴影",
+      "kind": "SYSU_interior_sports",
+      "triangles": 8,
+      "flat": 8,
+      "edges": 0,
+      "wrong": 0
+    },
+    {
+      "name": "棕榈叶",
+      "kind": "SYSU_paint",
+      "triangles": 2400,
+      "flat": 0,
+      "edges": 0,
+      "wrong": 0
+    },
+    {
+      "name": "兰园 5 号 · 石材地面和踏步",
+      "kind": "SYSU_interior_computing",
+      "triangles": 3998,
+      "flat": 1614,
+      "edges": 2384,
+      "wrong": 0
+    },
+    {
+      "name": "地理学院 · 走廊与楼梯",
+      "kind": "SYSU_interior_geoWing",
+      "triangles": 2020,
+      "flat": 784,
+      "edges": 1236,
+      "wrong": 0
+    },
+    {
+      "name": "地理学院 · 走廊与楼梯",
+      "kind": "SYSU_interior_geoWing",
+      "triangles": 1852,
+      "flat": 704,
+      "edges": 1148,
+      "wrong": 0
+    },
+    {
+      "name": "地理学院 · 走廊与楼梯",
+      "kind": "SYSU_interior_geoWing",
+      "triangles": 1869,
+      "flat": 707,
+      "edges": 1162,
+      "wrong": 0
+    },
+    {
+      "name": "各层地坪 · 河畔走廊",
+      "kind": "SYSU_interior_riverside",
+      "triangles": 3763,
+      "flat": 1541,
+      "edges": 2222,
+      "wrong": 0
+    },
+    {
+      "name": "环境学院 · 会议室和连廊地砖",
+      "kind": "SYSU_interior_Environment",
+      "triangles": 5322,
+      "flat": 2066,
+      "edges": 3256,
+      "wrong": 0
+    },
+    {
+      "name": "北学院楼 · 双塔楼梯与走廊",
+      "kind": "SYSU_interior_North",
+      "triangles": 7785,
+      "flat": 3229,
+      "edges": 4556,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 640,
+      "flat": 312,
+      "edges": 328,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 633,
+      "flat": 309,
+      "edges": 324,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 612,
+      "flat": 300,
+      "edges": 312,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 619,
+      "flat": 303,
+      "edges": 316,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 563,
+      "flat": 279,
+      "edges": 284,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 612,
+      "flat": 300,
+      "edges": 312,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 626,
+      "flat": 306,
+      "edges": 320,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 626,
+      "flat": 306,
+      "edges": 320,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 633,
+      "flat": 309,
+      "edges": 324,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 619,
+      "flat": 303,
+      "edges": 316,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 633,
+      "flat": 309,
+      "edges": 324,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 619,
+      "flat": 303,
+      "edges": 316,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 640,
+      "flat": 312,
+      "edges": 328,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 633,
+      "flat": 309,
+      "edges": 324,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 640,
+      "flat": 312,
+      "edges": 328,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 640,
+      "flat": 312,
+      "edges": 328,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 500,
+      "flat": 252,
+      "edges": 248,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 500,
+      "flat": 252,
+      "edges": 248,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 535,
+      "flat": 267,
+      "edges": 268,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 500,
+      "flat": 252,
+      "edges": 248,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 528,
+      "flat": 264,
+      "edges": 264,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 528,
+      "flat": 264,
+      "edges": 264,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 528,
+      "flat": 264,
+      "edges": 264,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 528,
+      "flat": 264,
+      "edges": 264,
+      "wrong": 0
+    },
+    {
+      "name": "内庭 · 走廊地砖",
+      "kind": "SYSU_interior_courts1",
+      "triangles": 528,
+      "flat": 264,
+      "edges": 264,
+      "wrong": 0
+    }
+  ]
+}

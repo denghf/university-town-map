@@ -1,0 +1,229 @@
+{
+  "mesh": [
+    {
+      "test": "airspace",
+      "ok": true,
+      "seconds": 0.6
+    },
+    {
+      "test": "corridors",
+      "ok": true,
+      "seconds": 1
+    },
+    {
+      "test": "riverSurface",
+      "ok": true,
+      "seconds": 1.2
+    },
+    {
+      "test": "surfaces",
+      "ok": true,
+      "seconds": 0.1
+    },
+    {
+      "test": "finishes",
+      "ok": true,
+      "seconds": 0.1
+    }
+  ],
+  "world": [
+    {
+      "test": "storeys",
+      "ok": true,
+      "seconds": 0.1
+    },
+    {
+      "test": "places",
+      "ok": true,
+      "seconds": 6.7
+    },
+    {
+      "test": "entries",
+      "ok": true,
+      "seconds": 14
+    },
+    {
+      "test": "flight",
+      "ok": true,
+      "seconds": 6.8
+    },
+    {
+      "test": "climate",
+      "ok": true,
+      "seconds": 6.9
+    },
+    {
+      "test": "shoulder",
+      "ok": true,
+      "seconds": 18.7
+    },
+    {
+      "test": "ceiling",
+      "ok": true,
+      "seconds": 6.8
+    },
+    {
+      "test": "underground",
+      "ok": true,
+      "seconds": 7.2
+    },
+    {
+      "test": "groves",
+      "ok": true,
+      "seconds": 20.5
+    },
+    {
+      "test": "population",
+      "ok": true,
+      "seconds": 8
+    },
+    {
+      "test": "reflections",
+      "ok": true,
+      "seconds": 12.7
+    },
+    {
+      "test": "quay",
+      "ok": true,
+      "seconds": 6.2
+    }
+  ],
+  "buildings": [
+    {
+      "test": "study",
+      "ok": true,
+      "seconds": 14.5
+    },
+    {
+      "test": "studyWings",
+      "ok": true,
+      "seconds": 17.7
+    },
+    {
+      "test": "reading",
+      "ok": true,
+      "seconds": 34.1
+    },
+    {
+      "test": "arena",
+      "ok": true,
+      "seconds": 11.7
+    },
+    {
+      "test": "training",
+      "ok": true,
+      "seconds": 10.9
+    },
+    {
+      "test": "stand",
+      "ok": true,
+      "seconds": 16.3
+    },
+    {
+      "test": "residences",
+      "ok": true,
+      "seconds": 15.4
+    },
+    {
+      "test": "studentHub",
+      "ok": true,
+      "seconds": 23.3
+    },
+    {
+      "test": "press",
+      "ok": true,
+      "seconds": 10.8
+    },
+    {
+      "test": "towers",
+      "ok": true,
+      "seconds": 103.3
+    },
+    {
+      "test": "scienceHall",
+      "ok": true,
+      "seconds": 45.6
+    },
+    {
+      "test": "plaza",
+      "ok": true,
+      "seconds": 9.8
+    },
+    {
+      "test": "northCollege",
+      "ok": true,
+      "seconds": 35.6
+    },
+    {
+      "test": "environment",
+      "ok": true,
+      "seconds": 27.7
+    },
+    {
+      "test": "science",
+      "ok": true,
+      "seconds": 42.1
+    },
+    {
+      "test": "southScience",
+      "ok": true,
+      "seconds": 40.1
+    }
+  ],
+  "controls": [
+    {
+      "test": "layout",
+      "ok": true,
+      "seconds": 2.3
+    },
+    {
+      "test": "search",
+      "ok": true,
+      "seconds": 24.1
+    },
+    {
+      "test": "controls",
+      "ok": true,
+      "seconds": 59.9
+    },
+    {
+      "test": "classMap",
+      "ok": true,
+      "seconds": 23.9
+    },
+    {
+      "test": "levelMap",
+      "ok": true,
+      "seconds": 336.6
+    }
+  ],
+  "travel": [
+    {
+      "test": "passages",
+      "ok": true,
+      "seconds": 80.8
+    },
+    {
+      "test": "journeys",
+      "ok": true,
+      "seconds": 448.3
+    }
+  ],
+  "release": [
+    {
+      "test": "release",
+      "ok": true,
+      "seconds": 23.9
+    },
+    {
+      "test": "guideEntry",
+      "ok": true,
+      "seconds": 23.5
+    },
+    {
+      "test": "recovery",
+      "ok": true,
+      "seconds": 50
+    }
+  ]
+}

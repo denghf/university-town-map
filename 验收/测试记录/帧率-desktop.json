@@ -1,0 +1,543 @@
+{
+  "width": 1440,
+  "height": 900,
+  "scale": 2,
+  "duration": 3350,
+  "quality": "auto",
+  "scenes": [
+    {
+      "name": "dock",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 19.5,
+      "p99": 21.6,
+      "calls": 615,
+      "triangles": 1683834,
+      "peak": 2689923,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 854,
+        "textures": 155
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "river",
+      "fps": 60,
+      "median": 16.8,
+      "p95": 18.8,
+      "p99": 19.3,
+      "calls": 536,
+      "triangles": 2136383,
+      "peak": 2403589,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 883,
+        "textures": 159
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 23,
+      "mode": "car",
+      "lost": false
+    },
+    {
+      "name": "lakeside",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 19.1,
+      "p99": 20.1,
+      "calls": 503,
+      "triangles": 1371814,
+      "peak": 2131082,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 922,
+        "textures": 161
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "riverNight",
+      "fps": 60,
+      "median": 16.6,
+      "p95": 19.2,
+      "p99": 20.2,
+      "calls": 465,
+      "triangles": 1418408,
+      "peak": 2252927,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1004,
+        "textures": 162
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "gate",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 18.9,
+      "p99": 19.2,
+      "calls": 687,
+      "triangles": 2184927,
+      "peak": 2543129,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1004,
+        "textures": 162
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 23,
+      "mode": "car",
+      "lost": false
+    },
+    {
+      "name": "teaching",
+      "fps": 60,
+      "median": 16.8,
+      "p95": 18.9,
+      "p99": 19.2,
+      "calls": 555,
+      "triangles": 1540087,
+      "peak": 2301202,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1066,
+        "textures": 168
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "classC201",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 18.4,
+      "p99": 19.3,
+      "calls": 702,
+      "triangles": 1783350,
+      "peak": 2065256,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1081,
+        "textures": 169
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "classE505",
+      "fps": 60,
+      "median": 16.8,
+      "p95": 19.1,
+      "p99": 19.5,
+      "calls": 633,
+      "triangles": 1908562,
+      "peak": 2943608,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1081,
+        "textures": 169
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "towerB625",
+      "fps": 60,
+      "median": 16.6,
+      "p95": 19,
+      "p99": 20,
+      "calls": 260,
+      "triangles": 947383,
+      "peak": 1277103,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1094,
+        "textures": 169
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "library",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 18.8,
+      "p99": 19.1,
+      "calls": 444,
+      "triangles": 1496462,
+      "peak": 2525004,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1097,
+        "textures": 169
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "reading",
+      "fps": 60,
+      "median": 16.8,
+      "p95": 18.3,
+      "p99": 19.1,
+      "calls": 355,
+      "triangles": 1373036,
+      "peak": 2172148,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1113,
+        "textures": 169
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "seminar",
+      "fps": 60,
+      "median": 16.6,
+      "p95": 18.7,
+      "p99": 19.3,
+      "calls": 352,
+      "triangles": 1258850,
+      "peak": 2132388,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1114,
+        "textures": 169
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "dorms",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 18.4,
+      "p99": 19,
+      "calls": 460,
+      "triangles": 954763,
+      "peak": 1205561,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1269,
+        "textures": 177
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "lan",
+      "fps": 60,
+      "median": 16.5,
+      "p95": 19.6,
+      "p99": 20.6,
+      "calls": 156,
+      "triangles": 649106,
+      "peak": 1002996,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1294,
+        "textures": 177
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "manage",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 19.2,
+      "p99": 20.2,
+      "calls": 236,
+      "triangles": 919355,
+      "peak": 1335607,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1296,
+        "textures": 177
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "courts",
+      "fps": 60,
+      "median": 16.4,
+      "p95": 19.3,
+      "p99": 19.6,
+      "calls": 820,
+      "triangles": 2085801,
+      "peak": 2652110,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1316,
+        "textures": 177
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "gym",
+      "fps": 60,
+      "median": 16.8,
+      "p95": 18.7,
+      "p99": 19.5,
+      "calls": 396,
+      "triangles": 1066796,
+      "peak": 1417273,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1337,
+        "textures": 177
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "pool",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 18.8,
+      "p99": 19.4,
+      "calls": 353,
+      "triangles": 971021,
+      "peak": 1377446,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1359,
+        "textures": 178
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "medical",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 18.7,
+      "p99": 19.3,
+      "calls": 494,
+      "triangles": 1072208,
+      "peak": 1634557,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1395,
+        "textures": 178
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "track",
+      "fps": 60,
+      "median": 16.6,
+      "p95": 18.3,
+      "p99": 19.1,
+      "calls": 558,
+      "triangles": 1185592,
+      "peak": 1320198,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1400,
+        "textures": 178
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "walk",
+      "lost": false
+    },
+    {
+      "name": "gdut",
+      "fps": 60,
+      "median": 16.5,
+      "p95": 19.2,
+      "p99": 19.3,
+      "calls": 201,
+      "triangles": 451801,
+      "peak": 628452,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1553,
+        "textures": 202
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 0,
+      "mode": "car",
+      "lost": false
+    },
+    {
+      "name": "flight",
+      "fps": 60,
+      "median": 16.7,
+      "p95": 18.4,
+      "p99": 18.8,
+      "calls": 1144,
+      "triangles": 2857246,
+      "peak": 3258334,
+      "canvas": [
+        1979,
+        1237
+      ],
+      "gpu": {
+        "geometries": 1553,
+        "textures": 201
+      },
+      "heapMB": 1297,
+      "pressure": 0,
+      "ratio": 1,
+      "actualDistance": 42,
+      "mode": "air",
+      "lost": false
+    }
+  ],
+  "loadMs": 5180,
+  "device": {
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+    "tier": "auto",
+    "target": 60
+  }
+}
